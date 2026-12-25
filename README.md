@@ -1,7 +1,7 @@
 <!-- Animated Typing Header Banner -->
 <p align="center">
   <a href="https://fuadalhasib.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Md+Fuad+Al+Hasib+%F0%9F%91%8B;Senior+AI+%26+Full-Stack+Engineer;Team+Lead+%40+Dviz+Technologies;Building+Agentic+AI+Systems+in+Production" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Hasib+%F0%9F%91%8B;Senior+AI+%26+Full-Stack+Engineer;Team+Lead+%40+Dviz+Technologies;Building+Agentic+AI+Systems+in+Production" alt="Typing SVG" />
   </a>
 </p>
 
