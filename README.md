@@ -1,4 +1,3 @@
-<!-- Animated Typing Header Banner -->
 <p align="center">
   <a href="https://fuadalhasib.com">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Md+Fuad+Al+Hasib+%F0%9F%91%8B;Senior+AI+%26+Full-Stack+Engineer;AI+Platform+Team+Lead;Building+Agentic+AI+Systems+in+Production" alt="Typing SVG" />
@@ -23,85 +22,107 @@
 ---
 
 ### What I have built
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+> ### Agentic Workflow Layer
+>
+> ![10+ agents/wk](https://img.shields.io/badge/10%2B_agents%2Fwk-~90%25_faster-0EA5E9?style=flat-square)
+>
+> Pluggable runtime with memory, tools, RAG, MCPs, evals & guardrails; integrated external **Google ADK** agents with stateful sessions and validation gates.
+
+</td>
+<td width="50%" valign="top">
+
+> ### Multi-Vendor Model Gateway
+>
+> ![Dynamic routing](https://img.shields.io/badge/Dynamic_Routing-4_domains-6366F1?style=flat-square)
+>
+> Unified gateway routing across cloud, self-hosted & serverless inference endpoints, paired with an automated **Arena.ai** ranking engine.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+> ### Multi-Tenant RAG Service
+>
+> ![Latency ~50% lower](https://img.shields.io/badge/Latency-~50%25_lower_(3.2s→1.5s)-10B981?style=flat-square)
+>
+> Standalone **Qdrant** knowledge-base microservice with GPU-accelerated parsing and strict agent, service & tenant-scoped retrieval.
+
+</td>
+<td width="50%" valign="top">
+
+> ### LLM Evaluation Engine
+>
+> ![Eval metrics](https://img.shields.io/badge/~2%25_FPR-~96%25_recall-EC4899?style=flat-square)
+>
+> Interactive workbench pairing deterministic syntactic checks with semantic scoring, validated on **~6k messages** via **Langfuse**.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+> ### "Bring Your Own Key"
+>
+> ![BYOK and Credits](https://img.shields.io/badge/Zero_Leakage-Ledger_Billing-F59E0B?style=flat-square)
+>
+> **HashiCorp Vault** secret isolation letting users bring their own API keys, plus a ledger-based credit system synced to real-time token usage.
+
+</td>
+<td width="50%" valign="top">
+
+> ### MCP Ecosystem & Observability
+>
+> ![40+ MCP servers](https://img.shields.io/badge/40%2B_MCP_Servers-Token_Tracking-8B5CF6?style=flat-square)
+>
+> Native, Google & Microsoft MCP servers giving agents standardized tool access, alongside per-request latency, usage & cost observability.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+> ### Automated QA Platform
+>
+> ![Automated QA](https://img.shields.io/badge/UI_%7C_API_%7C_Load-Auto_Test_Gen-14B8A6?style=flat-square)
+>
+> Standalone QA engine running UI, API & performance suites with **feature-based automated test-case generation** for continuous verification.
+
+</td>
+<td width="50%" valign="top">
+
+> ### High-Throughput ETL Pipelines
+>
+> ![ETL Pipelines](https://img.shields.io/badge/100K%2B_Records-~2x_Throughput-F97316?style=flat-square)
+>
+> Scheduled **Airflow** ingestion pipelines with resilient web extraction and custom transformation modules eliminating data redundancy.
+
+</td>
+</tr>
+</table>
+
 <table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <br />
-      <strong>🤖 Agentic Workflow Layer</strong><br />
-      <img src="https://img.shields.io/badge/10%2B_agents%2Fwk-~90%25_faster-0EA5E9?style=flat-square" alt="10+ agents/week" />
-      <p>Pluggable runtime with memory, tools, RAG, MCPs, evals &amp; guardrails; integrated external <strong>Google ADK</strong> agents with stateful sessions and validation gates.</p>
-      <br />
-    </td>
-    <td width="50%" valign="top">
-      <br />
-      <strong>🔀 Multi-Vendor Model Gateway</strong><br />
-      <img src="https://img.shields.io/badge/Dynamic_Routing-4_domains-6366F1?style=flat-square" alt="Dynamic routing" />
-      <p>Unified gateway routing across cloud, self-hosted &amp; serverless inference endpoints, paired with an automated <strong>Arena.ai</strong> ranking engine.</p>
-      <br />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <br />
-      <strong>🧠 Multi-Tenant RAG Service</strong><br />
-      <img src="https://img.shields.io/badge/Latency-~50%25_lower_(3.2s→1.5s)-10B981?style=flat-square" alt="Latency ~50% lower" />
-      <p>Standalone <strong>Qdrant</strong> knowledge-base microservice with GPU-accelerated parsing and strict agent, service &amp; tenant-scoped retrieval.</p>
-      <br />
-    </td>
-    <td width="50%" valign="top">
-      <br />
-      <strong>🧪 LLM Evaluation Engine</strong><br />
-      <img src="https://img.shields.io/badge/~2%25_FPR-~96%25_recall-EC4899?style=flat-square" alt="Eval metrics" />
-      <p>Interactive workbench pairing deterministic syntactic checks with semantic scoring, validated on <strong>~6k messages</strong> via <strong>Langfuse</strong>.</p>
-      <br />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <br />
-      <strong>🔐 BYOK</strong><br />
-      <img src="https://img.shields.io/badge/Zero_Leakage-Ledger_Billing-F59E0B?style=flat-square" alt="BYOK and Credits" />
-      <p><strong>HashiCorp Vault</strong> secret isolation letting users bring their own API keys, plus a ledger-based credit system synced to real-time token usage.</p>
-      <br />
-    </td>
-    <td width="50%" valign="top">
-      <br />
-      <strong>🔌 MCP Ecosystem &amp; Observability</strong><br />
-      <img src="https://img.shields.io/badge/40%2B_MCP_Servers-Token_Tracking-8B5CF6?style=flat-square" alt="40+ MCP servers" />
-      <p>Native, Google &amp; Microsoft MCP servers giving agents standardized tool access, alongside per-request latency, usage &amp; cost observability.</p>
-      <br />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <br />
-      <strong>✅ Automated QA Platform</strong><br />
-      <img src="https://img.shields.io/badge/UI_%7C_API_%7C_Load-Auto_Test_Gen-14B8A6?style=flat-square" alt="Automated QA" />
-      <p>Standalone QA engine running UI, API &amp; performance suites with <strong>feature-based automated test-case generation</strong> for continuous verification.</p>
-      <br />
-    </td>
-    <td width="50%" valign="top">
-      <br />
-      <strong>⚡ High-Throughput ETL Pipelines</strong><br />
-      <img src="https://img.shields.io/badge/100K%2B_Records-~2x_Throughput-F97316?style=flat-square" alt="ETL Pipelines" />
-      <p>Scheduled <strong>Airflow</strong> ingestion pipelines with resilient web extraction and custom transformation modules eliminating data redundancy.</p>
-      <br />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-      <br />
-      <strong>📚 NLP Research: Bengali Paraphrase Generation</strong><br />
-      <img src="https://img.shields.io/badge/Human_Validation-61.1%25_vs._31.6%25_(~2x)-38BDF8?style=flat-square" alt="NLP Research Metric" />
-      <p>Semantic-aware analysis on <a href="https://huggingface.co/datasets/csebuetnlp/BanglaParaphrase">BanglaParaphrase</a>, nearly doubling prior baselines (<a href="https://huggingface.co/fuadalhasib/semantically-aware-banglat5-for-paraphrase">view model on Hugging Face</a>).</p>
-      <br />
-    </td>
-  </tr>
+<tr>
+<td width="440" valign="top">
+
+> ### NLP Research: Bengali Paraphrase Generation
+>
+> ![NLP Research Metric](https://img.shields.io/badge/Human_Validation-61.1%25_vs._31.6%25_(~2x)-38BDF8?style=flat-square)
+>
+> Semantic-aware analysis on [BanglaParaphrase](https://huggingface.co/datasets/csebuetnlp/BanglaParaphrase), nearly doubling prior baselines. &nbsp; [![Hugging Face Model](https://img.shields.io/badge/Model-Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/fuadalhasib/semantically-aware-banglat5-for-paraphrase)
+
+</td>
+</tr>
 </table>
 
 <p align="center">
   <a href="https://fuadalhasib.com">
-    <img src="https://img.shields.io/badge/Explore_Full_Interactive_Portfolio-fuadalhasib.com-38BDF8?style=flat-square&logo=vercel&logoColor=white" alt="Explore Full Portfolio" />
+    <img src="https://img.shields.io/badge/Explore_Full_Interactive_Portfolio-fuadalhasib.com-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" height="42" alt="Explore Full Portfolio" />
   </a>
 </p>
 
