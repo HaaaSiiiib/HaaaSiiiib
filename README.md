@@ -122,7 +122,7 @@
 
 <p align="center">
   <a href="https://fuadalhasib.com">
-    <img src="https://img.shields.io/badge/Explore_Full_Interactive_Portfolio-fuadalhasib.com-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" height="68" width="288" alt="Explore Full Portfolio" />
+    <img src="https://img.shields.io/badge/Explore_Full_Interactive_Portfolio-fuadalhasib.com-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" height="68" width="588" alt="Explore Full Portfolio" />
   </a>
 </p>
 
