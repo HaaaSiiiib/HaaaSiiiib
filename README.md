@@ -59,7 +59,7 @@
   <tr>
     <td width="50%" valign="top">
       <br />
-      <strong>🔐 BYOK &amp; Credit Billing</strong><br />
+      <strong>🔐 BYOK</strong><br />
       <img src="https://img.shields.io/badge/Zero_Leakage-Ledger_Billing-F59E0B?style=flat-square" alt="BYOK and Credits" />
       <p><strong>HashiCorp Vault</strong> secret isolation letting users bring their own API keys, plus a ledger-based credit system synced to real-time token usage.</p>
       <br />
