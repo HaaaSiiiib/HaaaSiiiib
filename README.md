@@ -1,7 +1,7 @@
 <!-- Animated Typing Header Banner -->
 <p align="center">
   <a href="https://fuadalhasib.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Hasib+%F0%9F%91%8B;Senior+AI+%26+Full-Stack+Engineer;Team+Lead+%40+Dviz+Technologies;Building+Agentic+AI+Systems+in+Production" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Md+Fuad+Al+Hasib+%F0%9F%91%8B;Senior+AI+%26+Full-Stack+Engineer;AI+Platform+Team+Lead;Building+Agentic+AI+Systems+in+Production" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,25 +20,90 @@
   </a>
 </p>
 
-<p align="center">
-  <em>I build systems where automation meets preference.</em><br />
-  Based in Sylhet, Bangladesh &bull; Remote
-</p>
-
 ---
 
-### About Me
+### What I have built
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <br />
+      <strong>🤖 Agentic Workflow Layer</strong><br />
+      <img src="https://img.shields.io/badge/10%2B_agents%2Fwk-~90%25_faster-0EA5E9?style=flat-square" alt="10+ agents/week" />
+      <p>Pluggable runtime with memory, tools, RAG, MCPs, evals &amp; guardrails; integrated external <strong>Google ADK</strong> agents with stateful sessions and validation gates.</p>
+      <br />
+    </td>
+    <td width="50%" valign="top">
+      <br />
+      <strong>🔀 Multi-Vendor Model Gateway</strong><br />
+      <img src="https://img.shields.io/badge/Dynamic_Routing-4_domains-6366F1?style=flat-square" alt="Dynamic routing" />
+      <p>Unified gateway routing across cloud, self-hosted &amp; serverless inference endpoints, paired with an automated <strong>Arena.ai</strong> ranking engine.</p>
+      <br />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <br />
+      <strong>🧠 Multi-Tenant RAG Service</strong><br />
+      <img src="https://img.shields.io/badge/Latency-~50%25_lower_(3.2s→1.5s)-10B981?style=flat-square" alt="Latency ~50% lower" />
+      <p>Standalone <strong>Qdrant</strong> knowledge-base microservice with GPU-accelerated parsing and strict agent, service &amp; tenant-scoped retrieval.</p>
+      <br />
+    </td>
+    <td width="50%" valign="top">
+      <br />
+      <strong>🧪 LLM Evaluation Engine</strong><br />
+      <img src="https://img.shields.io/badge/~2%25_FPR-~96%25_recall-EC4899?style=flat-square" alt="Eval metrics" />
+      <p>Interactive workbench pairing deterministic syntactic checks with semantic scoring, validated on <strong>~6k messages</strong> via <strong>Langfuse</strong>.</p>
+      <br />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <br />
+      <strong>🔐 BYOK &amp; Credit Billing</strong><br />
+      <img src="https://img.shields.io/badge/Zero_Leakage-Ledger_Billing-F59E0B?style=flat-square" alt="BYOK and Credits" />
+      <p><strong>HashiCorp Vault</strong> secret isolation letting users bring their own API keys, plus a ledger-based credit system synced to real-time token usage.</p>
+      <br />
+    </td>
+    <td width="50%" valign="top">
+      <br />
+      <strong>🔌 MCP Ecosystem &amp; Observability</strong><br />
+      <img src="https://img.shields.io/badge/40%2B_MCP_Servers-Token_Tracking-8B5CF6?style=flat-square" alt="40+ MCP servers" />
+      <p>Native, Google &amp; Microsoft MCP servers giving agents standardized tool access, alongside per-request latency, usage &amp; cost observability.</p>
+      <br />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <br />
+      <strong>✅ Automated QA Platform</strong><br />
+      <img src="https://img.shields.io/badge/UI_%7C_API_%7C_Load-Auto_Test_Gen-14B8A6?style=flat-square" alt="Automated QA" />
+      <p>Standalone QA engine running UI, API &amp; performance suites with <strong>feature-based automated test-case generation</strong> for continuous verification.</p>
+      <br />
+    </td>
+    <td width="50%" valign="top">
+      <br />
+      <strong>⚡ High-Throughput ETL Pipelines</strong><br />
+      <img src="https://img.shields.io/badge/100K%2B_Records-~2x_Throughput-F97316?style=flat-square" alt="ETL Pipelines" />
+      <p>Scheduled <strong>Airflow</strong> ingestion pipelines with resilient web extraction and custom transformation modules eliminating data redundancy.</p>
+      <br />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <br />
+      <strong>📚 NLP Research: Bengali Paraphrase Generation</strong><br />
+      <img src="https://img.shields.io/badge/Human_Validation-61.1%25_vs._31.6%25_(~2x)-38BDF8?style=flat-square" alt="NLP Research Metric" />
+      <p>Semantic-aware analysis on <a href="https://huggingface.co/datasets/csebuetnlp/BanglaParaphrase">BanglaParaphrase</a>, nearly doubling prior baselines (<a href="https://huggingface.co/fuadalhasib/semantically-aware-banglat5-for-paraphrase">view model on Hugging Face</a>).</p>
+      <br />
+    </td>
+  </tr>
+</table>
 
-I'm a **Senior AI & Full-Stack Engineer** and **Team Lead** with **3+ years** of remote production experience growing from Software Engineer to leading the engineering behind an enterprise-scale agentic AI orchestration platform.
-
-- Leading architecture for a **full-stack agentic orchestration platform** (multi-agent workflows, memory, MCP ecosystems, evals, and guardrails)
-- Built a dynamic workflow layer shipping **10+ custom native agents in a week** (~90% faster delivery)
-- Integrated a **multi-vendor model gateway** dynamically routing across cloud, self-hosted, and serverless inference endpoints, plus an **Arena.ai-backed ranking engine** across **4 domains**
-- Engineered a multi-tenant **Qdrant RAG microservice** cutting retrieval latency by **~50% (3.2s to 1.5s)**
-- Built **HashiCorp Vault BYOK**, a **ledger-based credit management system**, an interactive **LLM evaluation engine** (~2% FPR, ~96% recall on ~6k messages from platform conversations & Langfuse), **40+ MCP servers**, and standalone **Google ADK** agents
-- Architected an **automated QA platform** (UI, API, performance, and feature-based test-case generation) and **Airflow ETL pipelines** processing **100,000+ records (~2x throughput)**
-- Co-founded **BrandLif**, leading technical architecture and product delivery for local clients
-- NLP research: Bengali paraphrase generation (**61.1% vs. 31.6%** in human validation)
+<p align="center">
+  <a href="https://fuadalhasib.com">
+    <img src="https://img.shields.io/badge/Explore_Full_Interactive_Portfolio-fuadalhasib.com-38BDF8?style=flat-square&logo=vercel&logoColor=white" alt="Explore Full Portfolio" />
+  </a>
+</p>
 
 ---
 
